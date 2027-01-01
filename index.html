@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0d12">
+<title>مكتبة الإضاءة العربية · ٢٨ إضاءة سينمائية</title>
+<meta name="description" content="٢٨ نوع إضاءة سينمائية بالعربي: الاسم والترجمة، امتى تستخدمها، برومبت جاهز للـAI للصورة والفيديو، ورسم من فوق يوضح مكان النور والكاميرا.">
+<meta property="og:title" content="مكتبة الإضاءة العربية · ٢٨ إضاءة">
+<meta property="og:description" content="٢٨ إضاءة سينمائية بالعربي مع برومبتات جاهزة ورسم توضيحي لكل واحدة.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d12'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23ffc46b'/%3E%3Cpath d='M32 8v10M32 46v10M8 32h10M46 32h10' stroke='%232dd4bf' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0d12;--bg-soft:#0d1219;--surface:#111823;--surface-2:#161f2c;
+  --line:rgba(255,255,255,.07);--line-strong:rgba(255,255,255,.14);
+  --text:#e9eef6;--muted:#94a3b8;--muted-2:#64748b;
+  --brand:#2dd4bf;--brand-ink:#04231e;--brand-soft:rgba(45,212,191,.13);
+  --accent:#ffc46b;--radius:18px;--radius-sm:12px;
+  --shadow:0 22px 44px -28px rgba(0,0,0,.95);--ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 420px at 80% -6%,rgba(255,196,107,.10),transparent 70%),radial-gradient(620px 420px at 10% 2%,rgba(45,212,191,.10),transparent 72%),linear-gradient(180deg,#0a0d12,#080b10 60%,#0a0d12)}
+h1,h2,p{margin:0}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:clamp(14px,4vw,28px)}
+.hero{padding:clamp(28px,6vw,56px) 0 clamp(8px,2vw,16px);text-align:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:var(--surface);border:1px solid var(--line-strong);font-size:12px;color:var(--muted)}
+.badge b{color:var(--brand);font-weight:600}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.hero h1{font-size:clamp(26px,6.4vw,44px);line-height:1.25;margin:16px 0 10px;font-weight:700;letter-spacing:-.5px}
+.hero h1 span{color:var(--brand)}
+.lede{max-width:640px;margin:0 auto;color:var(--muted);font-size:clamp(13.5px,3.4vw,15.5px)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:20px 0 6px}
+.fbtn{padding:7px 14px;border-radius:99px;background:var(--surface);border:1px solid var(--line-strong);color:var(--muted);font-size:12.5px;cursor:pointer;transition:all .2s var(--ease)}
+.fbtn:hover{color:var(--text);border-color:rgba(45,212,191,.4)}
+.count{align-self:center;font-size:11.5px;color:var(--muted-2);padding:4px 10px;border-radius:99px;border:1px dashed var(--line-strong)}
+.fbtn.is-on{background:var(--brand-soft);border-color:rgba(45,212,191,.55);color:#c9fbf1;font-weight:600}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));padding:clamp(14px,3vw,26px) 0 50px}
+.card{background:linear-gradient(180deg,var(--surface),var(--bg-soft));border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;transition:border-color .3s var(--ease),transform .3s var(--ease)}
+.card:hover{border-color:rgba(45,212,191,.28)}
+.card.is-hidden{display:none}
+.diagram svg{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.card__head{display:flex;align-items:flex-start;gap:10px}
+.num{flex:0 0 auto;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:rgba(255,196,107,.12);border:1px solid rgba(255,196,107,.3);color:var(--accent);font-size:13px;font-weight:700}
+.card__t h2{font-size:16.5px;font-weight:700;line-height:1.3;direction:ltr;text-align:right}
+.card__t .ar{font-size:13px;color:var(--accent);font-weight:600}
+.desc{color:var(--muted);font-size:13.5px}
+.cap{font-size:11.5px;color:var(--muted-2);display:flex;gap:6px;align-items:baseline}
+.cap__k{flex:0 0 auto;padding:1px 7px;border-radius:6px;background:rgba(45,212,191,.12);color:#8fe6da;font-size:10.5px}
+.when{font-size:12.5px;color:#c7d2e0}
+.when b{color:var(--text);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:10.5px;padding:2px 9px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+.prompt{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:9px 10px}
+.prompt__h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px}
+.prompt__h span{font-size:11px;color:var(--muted-2);font-weight:600}
+.copy{padding:3px 10px;border-radius:8px;border:1px solid var(--line-strong);background:transparent;color:var(--muted);font-size:11px;cursor:pointer;transition:all .2s}
+.copy:hover{color:var(--text);border-color:rgba(45,212,191,.5)}
+.copy.is-done{background:var(--brand-soft);border-color:rgba(45,212,191,.6);color:#c9fbf1}
+.prompt code{display:block;direction:ltr;text-align:left;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;line-height:1.65;color:#d7e3f4;word-break:break-word}
+.foot{border-top:1px solid var(--line);padding:26px 0 40px;text-align:center;color:var(--muted-2);font-size:12px}
+.foot b{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .card{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <span class="badge"><span class="dot"></span> ٢٨ إضاءة · عربي <b>RTL</b> · برومبتات جاهزة</span>
+  <h1><span>مكتبة الإضاءة</span><br>٢٨ إضاءة سينمائية بالعربي</h1>
+  <p class="lede">كل إضاءة فيها اسمها الإنجليزي والترجمة العربية، امتى تستخدمها، برومبت إنجليزي جاهز للـAI (صورة وفيديو)، ورسم من فوق يوضح مكان النور والكاميرا والموضوع. اضغط «نسخ» وخذ البرومبت زي ما هو.</p>
+</header>
+<main class="wrap">
+  <div class="filters" id="filters"><button class="fbtn is-on" type="button" data-f="الكل">الكل</button><button class="fbtn" type="button" data-f="بورتريه">بورتريه</button><button class="fbtn" type="button" data-f="دراما">دراما</button><button class="fbtn" type="button" data-f="رعب">رعب</button><button class="fbtn" type="button" data-f="منتج">منتج</button><button class="fbtn" type="button" data-f="ليلي">ليلي</button><button class="fbtn" type="button" data-f="خارجي">خارجي</button><button class="fbtn" type="button" data-f="داخلي">داخلي</button><button class="fbtn" type="button" data-f="مسرح">مسرح</button><button class="fbtn" type="button" data-f="نوار">نوار</button><button class="fbtn" type="button" data-f="وثائقي">وثائقي</button><button class="fbtn" type="button" data-f="رومانسي">رومانسي</button></div>
+  <div class="grid" id="grid">
+    <article class="card" data-tags="دراما بورتريه">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="60" y="18" width="180" height="26" rx="6" fill="#ffd9a0" opacity=".16"/><rect x="60" y="18" width="180" height="26" rx="6" fill="none" stroke="#ffd9a0" stroke-width="1" opacity=".45"/><polygon points="150.0,16 176.0,92.0 124.0,92.0" fill="#ffd9a0" opacity=".13"/><circle cx="150.0" cy="16" r="18.0" fill="#ffd9a0" opacity=".10"/><circle cx="150.0" cy="16" r="7.5" fill="#ffd9a0" opacity=".95"/><circle cx="150.0" cy="16" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١</span>
+        <div class="card__t">
+          <h2>Silhouette</h2>
+          <p class="ar">ظل كامل</p>
+        </div>
+      </div>
+      <p class="desc">الموضوع أسود تمامًا قدام خلفية ساطعة، والتفاصيل بتضيع عن قصد والشكل هو اللي بيتكلم.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نور قوي من ورا الموضوع · مفيش أي إضاءة على الوش</p>
+      <p class="when"><b>امتى تستخدمها:</b> لحظة وداع، أو مقدمة عنوان، أو منتج عايز شكله الخارجي بس من غير تفاصيل.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">بورتريه</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>a lone figure in complete silhouette against a bright warm window, no fill light on the face, strong backlight halo on the shoulders, deep black foreground, 35mm, high contrast</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the figure stands still in silhouette as the bright background slowly dims, dust drifting through the backlight, camera slowly pushes in</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه خارجي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><circle cx="34" cy="60" r="16" fill="#ffc46b" opacity=".18"/><circle cx="34" cy="60" r="9" fill="#ffd79a"/><polygon points="60.7,59.5 158.9,67.6 141.1,116.4" fill="#ffc46b" opacity=".13"/><circle cx="60.7" cy="59.5" r="18.0" fill="#ffc46b" opacity=".10"/><circle cx="60.7" cy="59.5" r="7.5" fill="#ffc46b" opacity=".95"/><circle cx="60.7" cy="59.5" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢</span>
+        <div class="card__t">
+          <h2>Golden hour</h2>
+          <p class="ar">الساعة الذهبية</p>
+        </div>
+      </div>
+      <p class="desc">شمس واطية قبل الغروب، لون دافي من ٢٥٠٠ لـ٤٠٠٠ كلفن وظلال طويلة ناعمة.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> شمس واطية من شمال الكاميرا · ظلال طويلة</p>
+      <p class="when"><b>امتى تستخدمها:</b> رومانسية، إعلان عاطفي، أي مشهد عايز دفء وحنية من غير فلتر.</p>
+      <div class="chips"><span class="chip">بورتريه</span><span class="chip">خارجي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>portrait lit by low golden hour sun from camera-left, 3000K warm light, long soft shadows, glowing skin, gentle lens flare, shallow depth of field</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>golden hour sunlight flares across the lens as the subject turns slowly toward the sun, hair glowing at the edges, warm dust in the air</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما ليلي بورتريه">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="260" y="46" width="8" height="70" rx="4" fill="#ff3ea5" opacity=".22"/><rect x="262" y="48" width="4" height="66" rx="2" fill="#ff3ea5"/><rect x="22" y="46" width="8" height="70" rx="4" fill="#22d3ee" opacity=".22"/><rect x="24" y="48" width="4" height="66" rx="2" fill="#22d3ee"/><polygon points="227.3,71.3 156.7,117.1 143.3,66.9" fill="#ff3ea5" opacity=".13"/><circle cx="227.3" cy="71.3" r="18.0" fill="#ff3ea5" opacity=".10"/><circle cx="227.3" cy="71.3" r="7.5" fill="#ff3ea5" opacity=".95"/><circle cx="227.3" cy="71.3" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><polygon points="67.9,70.0 156.7,66.9 143.3,117.1" fill="#22d3ee" opacity=".13"/><circle cx="67.9" cy="70.0" r="18.0" fill="#22d3ee" opacity=".10"/><circle cx="67.9" cy="70.0" r="7.5" fill="#22d3ee" opacity=".95"/><circle cx="67.9" cy="70.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٣</span>
+        <div class="card__t">
+          <h2>Neon</h2>
+          <p class="ar">نيون</p>
+        </div>
+      </div>
+      <p class="desc">أنابيب نيون ملوّنة (ماجنتا وسيان) كمصادر حقيقية جوه الكادر، وتباين عالي وانعكاسات.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نيون ماجنتا من يمين · نيون سيان من شمال · خلفية مبلولة</p>
+      <p class="when"><b>امتى تستخدمها:</b> سايبربانك، مشهد ليلي في مدينة، أو غلاف عايز طاقة وشباب.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">ليلي</span><span class="chip">بورتريه</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>portrait lit by magenta and cyan neon signs, mixed color practicals, wet pavement reflections, strong color contrast on the skin, night city bokeh</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>neon signs flicker behind the subject, colored light sweeping across the face, reflections rippling in the puddles</code>
+      </div>
+    </article>
+    <article class="card" data-tags="ليلي دراما">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><circle cx="266" cy="45" r="10" fill="#dbeafe" opacity=".9"/><circle cx="271" cy="42" r="9" fill="#0d1219"/><polygon points="217.2,24.8 168.4,110.4 131.6,73.6" fill="#9fc6ff" opacity=".13"/><circle cx="217.2" cy="24.8" r="18.0" fill="#9fc6ff" opacity=".10"/><circle cx="217.2" cy="24.8" r="7.5" fill="#9fc6ff" opacity=".95"/><circle cx="217.2" cy="24.8" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٤</span>
+        <div class="card__t">
+          <h2>Moonlight</h2>
+          <p class="ar">ضوء القمر</p>
+        </div>
+      </div>
+      <p class="desc">نور أزرق بارد (حوالي ٩٠٠٠ كلفن) من فوق ومن الجنب، بيحوّل أي مشهد لليل هادي ومسرحي.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> قمر من أعلى-يمين · إضاءة زرقاء باردة</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشاهد ليلية خارجية، أو لحظة وحدة وتأمل من غير ما تبقى معتمة.</p>
+      <div class="chips"><span class="chip">ليلي</span><span class="chip">دراما</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>cool moonlight from high camera-right at 9000K, blue shadows, silver rim on the hair, night exterior, crisp hard shadows on the ground</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>moonlight flickers through moving branches as clouds pass, the subject&#x27;s breath visible in the cold air</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما ليلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><ellipse cx="98.0" cy="146" rx="14" ry="6" fill="#ff8a3d" opacity=".25"/><path d="M98.0 140 q6 8 0 14 q-6 -6 0 -14" fill="#ffb066"/><polygon points="110.0,22.7 172.5,79.0 127.5,105.0" fill="#ff8a3d" opacity=".13"/><circle cx="110.0" cy="22.7" r="18.0" fill="#ff8a3d" opacity=".10"/><circle cx="110.0" cy="22.7" r="7.5" fill="#ff8a3d" opacity=".95"/><circle cx="110.0" cy="22.7" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٥</span>
+        <div class="card__t">
+          <h2>Firelight</h2>
+          <p class="ar">ضوء النار</p>
+        </div>
+      </div>
+      <p class="desc">نار حقيقية بلون برتقالي دافي جدًا (حوالي ١٩٠٠ كلفن) بترقص، والظلال بتتحرك معاها.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نار من تحت-شمال · الضوء بيرقص</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد حول النار، ذكريات، أو لحظة دافية في مكان بارد.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">ليلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>face lit only by warm firelight from below frame at 1900K, orange highlights, deep flickering shadows, embers floating, dark surroundings</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>firelight dances across the face, shadows shifting with the flames, sparks rising slowly in the background</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما نوار">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="8" y="34" width="30" height="96" rx="3" fill="#1a2432" stroke="#2b3a4d"/><line x1="10" y1="40" x2="36" y2="40" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="50" x2="36" y2="50" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="60" x2="36" y2="60" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="70" x2="36" y2="70" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="80" x2="36" y2="80" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="90" x2="36" y2="90" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="100" x2="36" y2="100" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="110" x2="36" y2="110" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><line x1="10" y1="120" x2="36" y2="120" stroke="#5b7086" stroke-width="2.4" opacity=".8"/><polygon points="66.3,77.2 154.5,66.4 145.5,117.6" fill="#ffe6b0" opacity=".13"/><circle cx="66.3" cy="77.2" r="18.0" fill="#ffe6b0" opacity=".10"/><circle cx="66.3" cy="77.2" r="7.5" fill="#ffe6b0" opacity=".95"/><circle cx="66.3" cy="77.2" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٦</span>
+        <div class="card__t">
+          <h2>Blinds</h2>
+          <p class="ar">ضوء الشبكة</p>
+        </div>
+      </div>
+      <p class="desc">شمس قوية داخلة من ستارة معرّضة، بترسم خطوط حادة على الوش والحيطة.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> شمس من شمال · ستارة معرّضة تعمل خطوط</p>
+      <p class="when"><b>امتى تستخدمها:</b> فيلم نوار، مشهد تحقيق، أو أي لقطة عايزة شكل جرافيكي قوي.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">نوار</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>hard sunlight through venetian blinds casting striped shadows across the face and the wall, film noir, smoke in the air, high contrast</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the blinds sway slightly, striped shadows sliding across the subject&#x27;s face, dust visible in the shafts of light</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما رعب">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="76.4,49.5 163.0,69.5 137.0,114.5" fill="#ff2d2d" opacity=".13"/><circle cx="76.4" cy="49.5" r="18.0" fill="#ff2d2d" opacity=".10"/><circle cx="76.4" cy="49.5" r="7.5" fill="#ff2d2d" opacity=".95"/><circle cx="76.4" cy="49.5" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٧</span>
+        <div class="card__t">
+          <h2>Red</h2>
+          <p class="ar">إضاءة حمراء</p>
+        </div>
+      </div>
+      <p class="desc">مصدر أحمر واحد بيغرق المشهد، وبيستخدم للخطر أو الشهوة أو التنبيه.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مصدر أحمر واحد من شمال الكاميرا · خلفية سودا</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد توتر، غرفة تحكم، أو لحظة غضب من غير كلام.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">رعب</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>single deep red light source from camera-left, saturated crimson on the skin, black background, hard falloff, cinematic thriller still</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the red light pulses slowly brighter and dimmer, the subject&#x27;s eyes catching the glow</code>
+      </div>
+    </article>
+    <article class="card" data-tags="رعب دراما">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="150.0,16 176.0,92.0 124.0,92.0" fill="#ffb066" opacity=".13"/><circle cx="150.0" cy="16" r="18.0" fill="#ffb066" opacity=".10"/><circle cx="150.0" cy="16" r="7.5" fill="#ffb066" opacity=".95"/><circle cx="150.0" cy="16" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٨</span>
+        <div class="card__t">
+          <h2>Underlight</h2>
+          <p class="ar">ضوء من تحت</p>
+        </div>
+      </div>
+      <p class="desc">نور من تحت الوش بيقلب الظلال المعتادة، والعينين بتقع في تجويف أسود.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نور من تحت بالظبط · ظلال مقلوبة</p>
+      <p class="when"><b>امتى تستخدمها:</b> حكاية مخيفة، شرير، أو أي لحظة عايزة إحساس غلط ومقلق.</p>
+      <div class="chips"><span class="chip">رعب</span><span class="chip">دراما</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>harsh uplight from below the chin at 2700K, hollow eye sockets, inverted shadows, campfire horror storytelling look, pitch black background</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the uplight flickers like a torch, shadows crawling upward across the face</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه دراما">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="211.3,143.4 133.3,111.9 166.7,72.1" fill="#bfe9ff" opacity=".13"/><circle cx="211.3" cy="143.4" r="18.0" fill="#bfe9ff" opacity=".10"/><circle cx="211.3" cy="143.4" r="7.5" fill="#bfe9ff" opacity=".95"/><circle cx="211.3" cy="143.4" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٩</span>
+        <div class="card__t">
+          <h2>Rim light</h2>
+          <p class="ar">ضوء الحدود</p>
+        </div>
+      </div>
+      <p class="desc">نور قوي من ورا بيعمل خط رفيع على الشعر والكتف، بيفصل الموضوع عن الخلفية.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نور من ورا-يمين · خط فاصل على الكتف</p>
+      <p class="when"><b>امتى تستخدمها:</b> لما الموضوع بيلبس غامق والخلفية غامقة، أو عايزين شكل نضيف وفخم.</p>
+      <div class="chips"><span class="chip">بورتريه</span><span class="chip">دراما</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>strong rim light from behind camera-right, thin bright edge on hair and shoulders, subject mostly in shadow, dark background, clean separation</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the rim light intensifies as the subject turns their head, edge light travelling along the jawline</code>
+      </div>
+    </article>
+    <article class="card" data-tags="خارجي ليلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="20" y="58" width="20" height="70" rx="2" fill="#101a26" stroke="#22303f"/><rect x="25" y="66" width="4" height="4" fill="#ffcc7a" opacity=".85"/><rect x="46" y="42" width="20" height="86" rx="2" fill="#101a26" stroke="#22303f"/><rect x="51" y="50" width="4" height="4" fill="#ffcc7a" opacity=".85"/><rect x="72" y="64" width="20" height="64" rx="2" fill="#101a26" stroke="#22303f"/><rect x="77" y="72" width="4" height="4" fill="#ffcc7a" opacity=".85"/><rect x="228" y="54" width="20" height="74" rx="2" fill="#101a26" stroke="#22303f"/><rect x="233" y="62" width="4" height="4" fill="#ffcc7a" opacity=".85"/><rect x="252" y="38" width="20" height="90" rx="2" fill="#101a26" stroke="#22303f"/><rect x="257" y="46" width="4" height="4" fill="#ffcc7a" opacity=".85"/><rect x="276" y="62" width="20" height="66" rx="2" fill="#101a26" stroke="#22303f"/><rect x="281" y="70" width="4" height="4" fill="#ffcc7a" opacity=".85"/><polygon points="150.0,16 176.0,92.0 124.0,92.0" fill="#3b82f6" opacity=".13"/><circle cx="150.0" cy="16" r="21.599999999999998" fill="#3b82f6" opacity=".10"/><circle cx="150.0" cy="16" r="9" fill="#3b82f6" opacity=".95"/><circle cx="150.0" cy="16" r="9" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٠</span>
+        <div class="card__t">
+          <h2>Blue hour</h2>
+          <p class="ar">الساعة الزرقاء</p>
+        </div>
+      </div>
+      <p class="desc">بعد الغروب بشوية: نور أزرق متساوي (٩٠٠٠–١٢٠٠٠ كلفن) مع إضاءة دافية من الشبابيك.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> سما زرقا متساوية · شبابيك دافية في الخلفية</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد مدينة، أو بورتريه خارجي عايز خلفية زرقا وإحساس هادي.</p>
+      <div class="chips"><span class="chip">خارجي</span><span class="chip">ليلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>blue hour ambient at 10000K, deep teal sky, warm practical window glow in the background, even soft light on the face, cinematic cityscape</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>city windows switch on one by one as the sky deepens from teal to navy</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما رعب">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="150.0,16 176.0,92.0 124.0,92.0" fill="#e8f0ff" opacity=".13"/><circle cx="150.0" cy="16" r="18.0" fill="#e8f0ff" opacity=".10"/><circle cx="150.0" cy="16" r="7.5" fill="#e8f0ff" opacity=".95"/><circle cx="150.0" cy="16" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١١</span>
+        <div class="card__t">
+          <h2>Top light</h2>
+          <p class="ar">ضوء من فوق</p>
+        </div>
+      </div>
+      <p class="desc">نور حاد من فوق الراس بالظبط: ظل تحت الحواجب والأنف، وإحساس تحقيق أو سجن.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نور عمودي من فوق · ظلال تحت العين</p>
+      <p class="when"><b>امتى تستخدمها:</b> غرفة استجواب، مشهد سلطة، أو لحظة ضغط نفسي.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">رعب</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>hard overhead light directly above the head, deep shadows under the brows and nose, interrogation room feel, single source, dark corners</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the overhead lamp swings slightly, shadows rotating around the subject&#x27;s eyes</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه دراما">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="70.0,92.0 150.0,66.0 150.0,118.0" fill="#fff3d6" opacity=".13"/><circle cx="70.0" cy="92.0" r="18.0" fill="#fff3d6" opacity=".10"/><circle cx="70.0" cy="92.0" r="7.5" fill="#fff3d6" opacity=".95"/><circle cx="70.0" cy="92.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٢</span>
+        <div class="card__t">
+          <h2>Split</h2>
+          <p class="ar">نص الوش</p>
+        </div>
+      </div>
+      <p class="desc">نور واحد على زاوية ٩٠°، نص الوش مضيء ونصه التاني أسود تمامًا.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مفتاح على ٩٠° من شمال الكاميرا · نص الوش في الظل</p>
+      <p class="when"><b>امتى تستخدمها:</b> بورتريه قوي، أو مشهد فيه صراع داخلي وشخصين في شخص واحد.</p>
+      <div class="chips"><span class="chip">بورتريه</span><span class="chip">دراما</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>split lighting, key light at 90 degrees camera-left, exactly half the face lit, the other half in pure black, dark seamless background</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the subject turns slowly into the light, the lit half of the face growing while the other stays black</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="93.4,35.4 168.4,73.6 131.6,110.4" fill="#ffe9c4" opacity=".13"/><circle cx="93.4" cy="35.4" r="18.0" fill="#ffe9c4" opacity=".10"/><circle cx="93.4" cy="35.4" r="7.5" fill="#ffe9c4" opacity=".95"/><circle cx="93.4" cy="35.4" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٣</span>
+        <div class="card__t">
+          <h2>Rembrandt</h2>
+          <p class="ar">رمبراندت</p>
+        </div>
+      </div>
+      <p class="desc">مفتاح على ٤٥° ومن فوق، بيعمل مثلث صغير من النور تحت العين البعيدة. كلاسيكي ومتوازن.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مفتاح ٤٥° من فوق-شمال · مثلث نور تحت العين</p>
+      <p class="when"><b>امتى تستخدمها:</b> بورتريه احترافي، صورة شخصية رسمية، أو أي وش عايز عمق من غير قسوة.</p>
+      <div class="chips"><span class="chip">بورتريه</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>Rembrandt lighting, key at 45 degrees above and to the side, small triangle of light under the far eye, dark background, classic portrait, 85mm</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>slow push-in as the subject tilts their head, the triangle of light sharpening under the eye</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما رومانسي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="190.0" y="140" width="7" height="16" rx="2" fill="#e9eef6" opacity=".55"/><path d="M193.5 132 q5 7 0 12 q-5 -5 0 -12" fill="#ffcc7a"/><polygon points="188.6,46.0 169.9,108.7 130.1,75.3" fill="#ffb15c" opacity=".13"/><circle cx="188.6" cy="46.0" r="18.0" fill="#ffb15c" opacity=".10"/><circle cx="188.6" cy="46.0" r="7.5" fill="#ffb15c" opacity=".95"/><circle cx="188.6" cy="46.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٤</span>
+        <div class="card__t">
+          <h2>Candle</h2>
+          <p class="ar">ضوء الشمعة</p>
+        </div>
+      </div>
+      <p class="desc">مصدر صغير جدًا ودافي (١٨٠٠ كلفن) قريب من الوش، والضوء بيموت بسرعة في الظلام.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> شمعة قريبة من تحت-يمين · سقوط سريع للضوء</p>
+      <p class="when"><b>امتى تستخدمها:</b> عشاء، مشهد تاريخي، أو لحظة حميمة من غير إضاءة صناعية.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">رومانسي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>face lit only by a single candle at 1800K held just below the face, warm falloff into darkness, soft glow on the skin, dark room</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the candle flame flickers, warm light breathing across the face, shadows swaying on the wall</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه داخلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="8" y="36" width="32" height="92" rx="3" fill="#dbeafe" opacity=".14" stroke="#7f9cbb"/><line x1="24" y1="36" x2="24" y2="128" stroke="#7f9cbb" stroke-width="1.6"/><line x1="8" y1="82" x2="40" y2="82" stroke="#7f9cbb" stroke-width="1.6"/><polygon points="76.1,79.0 154.5,66.4 145.5,117.6" fill="#eaf2ff" opacity=".13"/><circle cx="76.1" cy="79.0" r="18.0" fill="#eaf2ff" opacity=".10"/><circle cx="76.1" cy="79.0" r="7.5" fill="#eaf2ff" opacity=".95"/><circle cx="76.1" cy="79.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٥</span>
+        <div class="card__t">
+          <h2>Window</h2>
+          <p class="ar">ضوء الشباك</p>
+        </div>
+      </div>
+      <p class="desc">شباك كبير من ناحية واحدة = مصدر ناعم وواسع، بتدرّج لطيف على الوش.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> شباك كبير من شمال الكاميرا · تدرّج ناعم</p>
+      <p class="when"><b>امتى تستخدمها:</b> بورتريه هادي في البيت، مشهد حوار، أو أي لقطة محتاجة طبيعية وبسيطة.</p>
+      <div class="chips"><span class="chip">بورتريه</span><span class="chip">داخلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>soft north-facing window light from camera-left, gentle gradient across the face, calm interior, muted colors, natural documentary portrait</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>curtains move slightly, the window light softening and brightening across the subject&#x27;s face</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما ليلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="126" y="148" width="48" height="26" rx="4" fill="#8fd4ff" opacity=".18" stroke="#5f8fb0"/><polygon points="150.0,22.0 176.0,92.0 124.0,92.0" fill="#8fd4ff" opacity=".13"/><circle cx="150.0" cy="22.0" r="18.0" fill="#8fd4ff" opacity=".10"/><circle cx="150.0" cy="22.0" r="7.5" fill="#8fd4ff" opacity=".95"/><circle cx="150.0" cy="22.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٦</span>
+        <div class="card__t">
+          <h2>Screen</h2>
+          <p class="ar">ضوء الشاشة</p>
+        </div>
+      </div>
+      <p class="desc">لابتوب أو تليفون هو المصدر الوحيد: نور بارد من تحت-قدام مع رفة خفيفة.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> شاشة قدام الموضوع · نور بارد من تحت</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد مذاكرة بالليل، هاكر، أو حد لوحده قدام شاشته.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">ليلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>face lit only by a laptop screen, cool 7000K flicker from below-front, dark room, tiny screen reflections in the eyes, late night mood</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the screen content changes, light flickering across the face, reflections shifting in the eyes</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه منتج">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="16" y="60" width="16" height="60" rx="4" fill="#fff6ea" opacity=".18" stroke="#8b9bb0"/><polygon points="89.4,57.0 163.0,69.5 137.0,114.5" fill="#fff6ea" opacity=".13"/><circle cx="89.4" cy="57.0" r="18.0" fill="#fff6ea" opacity=".10"/><circle cx="89.4" cy="57.0" r="7.5" fill="#fff6ea" opacity=".95"/><circle cx="89.4" cy="57.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٧</span>
+        <div class="card__t">
+          <h2>Soft</h2>
+          <p class="ar">إضاءة ناعمة</p>
+        </div>
+      </div>
+      <p class="desc">مصدر كبير قريب من الموضوع: ظلال مفتوحة، انتقالات هادية، وبشرة نضيفة.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مصدر كبير قريب من يمين الكاميرا · ظلال مفتوحة</p>
+      <p class="when"><b>امتى تستخدمها:</b> بيبوتي، صور منتجات، أو أي حاجة عايزة شكل مريح ومحترم.</p>
+      <div class="chips"><span class="chip">بورتريه</span><span class="chip">منتج</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>very soft large source close to the face, wrap-around shadowless beauty light, gentle contrast, clean skin, neutral background</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the soft light gently shifts as the subject moves, shadows staying open and smooth</code>
+      </div>
+    </article>
+    <article class="card" data-tags="بورتريه دراما">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="232.3,44.5 163.0,114.5 137.0,69.5" fill="#ffffff" opacity=".13"/><circle cx="232.3" cy="44.5" r="18.0" fill="#ffffff" opacity=".10"/><circle cx="232.3" cy="44.5" r="7.5" fill="#ffffff" opacity=".95"/><circle cx="232.3" cy="44.5" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٨</span>
+        <div class="card__t">
+          <h2>Hard</h2>
+          <p class="ar">إضاءة حادة</p>
+        </div>
+      </div>
+      <p class="desc">مصدر صغير بعيد: حواف ظل قاطعة وتفاصيل قوية، إحساس واقعي وخشن.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مصدر صغير من يمين الكاميرا · حواف ظل قاطعة</p>
+      <p class="when"><b>امتى تستخدمها:</b> بورتريه إديتوريال، رياضة، أو مشهد عايز طاقة وخشونة.</p>
+      <div class="chips"><span class="chip">بورتريه</span><span class="chip">دراما</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>hard direct light, crisp-edged shadows, high micro-contrast on the skin, gritty editorial portrait, single bare bulb from camera-right</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the subject turns and the hard shadow edge cuts sharply across the face</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما منتج">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><path d="M40 150 q22 -6 44 0 q22 6 44 0" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".5"/><path d="M40 158 q22 -6 44 0 q22 6 44 0" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".5"/><path d="M40 166 q22 -6 44 0 q22 6 44 0" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".5"/><polygon points="122.6,16.8 174.4,83.1 125.6,100.9" fill="#a8e6ff" opacity=".13"/><circle cx="122.6" cy="16.8" r="18.0" fill="#a8e6ff" opacity=".10"/><circle cx="122.6" cy="16.8" r="7.5" fill="#a8e6ff" opacity=".95"/><circle cx="122.6" cy="16.8" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">١٩</span>
+        <div class="card__t">
+          <h2>Water</h2>
+          <p class="ar">ضوء على الماء</p>
+        </div>
+      </div>
+      <p class="desc">انعكاسات الماء (كاوستيك) بترسم خطوط متموّجة على الوش والحيطة، حركة وضوء في نفس الوقت.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مصدر من فوق · ماء بيعكس نمط متموّج</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد عند حمام سباحة، أو لقطة منتج عايزة إحساس فخم وحيوي.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">منتج</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>caustic ripples of pool water projected on the wall and skin, moving blue-white patterns, high contrast, summer heat</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>water ripples travel across the subject&#x27;s face and the wall, patterns shifting continuously</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما رعب">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="219.6,43.2 164.9,113.3 135.1,70.7" fill="#ffd9b0" opacity=".13"/><circle cx="219.6" cy="43.2" r="18.0" fill="#ffd9b0" opacity=".10"/><circle cx="219.6" cy="43.2" r="7.5" fill="#ffd9b0" opacity=".95"/><circle cx="219.6" cy="43.2" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٠</span>
+        <div class="card__t">
+          <h2>Low key</h2>
+          <p class="ar">لو كي</p>
+        </div>
+      </div>
+      <p class="desc">٩٠٪ من الكادر في الظل، ونور صغير بيلمس جزء من الوش بس. تباين عالي جدًا.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مفتاح صغير من يمين · أغلب الكادر ظل</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد تهديد، بورتريه درامي، أو أي لقطة عايزة غموض.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">رعب</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>low key lighting, 90 percent of the frame in shadow, a single small key grazing the cheek, chiaroscuro, black background, film still</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the small key light narrows to a sliver as the subject sinks deeper into shadow</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما ليلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="118" y="168" width="64" height="18" rx="5" fill="#1a2432" stroke="#3a4b5f"/><circle cx="126" cy="170" r="4" fill="#fff2cc"/><circle cx="174" cy="170" r="4" fill="#fff2cc"/><polygon points="150.0,160 124.0,92.0 176.0,92.0" fill="#fff2cc" opacity=".13"/><circle cx="150.0" cy="160" r="18.0" fill="#fff2cc" opacity=".10"/><circle cx="150.0" cy="160" r="7.5" fill="#fff2cc" opacity=".95"/><circle cx="150.0" cy="160" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><polygon points="122.6,160 125.6,83.1 174.4,100.9" fill="#fff2cc" opacity=".13"/><circle cx="122.6" cy="160" r="18.0" fill="#fff2cc" opacity=".10"/><circle cx="122.6" cy="160" r="7.5" fill="#fff2cc" opacity=".95"/><circle cx="122.6" cy="160" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢١</span>
+        <div class="card__t">
+          <h2>Headlights</h2>
+          <p class="ar">نور عربية</p>
+        </div>
+      </div>
+      <p class="desc">نور عربية من الخلف أو قدام الموضوع: شعاع قوي، فلير، وغبار واضح في الهوا.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> عربيتين من ورا الموضوع · شعاعين وفلير</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد مطاردة، وصول حد، أو لقطة افتتاحية فيها تهديد.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">ليلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>car headlights blasting from behind the subject, anamorphic flare, dust visible in the beams, silhouette, night road</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>headlights sweep across the frame as the car approaches, the flare growing and the silhouette sharpening</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما رعب ليلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><circle cx="70" cy="60" r="34" fill="#cfe4ff" opacity=".07"/><circle cx="120" cy="110" r="42" fill="#cfe4ff" opacity=".07"/><circle cx="210" cy="70" r="36" fill="#cfe4ff" opacity=".07"/><circle cx="250" cy="120" r="30" fill="#cfe4ff" opacity=".07"/><polygon points="177.4,160 125.6,100.9 174.4,83.1" fill="#cfe4ff" opacity=".13"/><circle cx="177.4" cy="160" r="18.0" fill="#cfe4ff" opacity=".10"/><circle cx="177.4" cy="160" r="7.5" fill="#cfe4ff" opacity=".95"/><circle cx="177.4" cy="160" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٢</span>
+        <div class="card__t">
+          <h2>Fog</h2>
+          <p class="ar">شبورة ودخان</p>
+        </div>
+      </div>
+      <p class="desc">دخان أو شبورة بتخلي الشعاع نفسه مرئي: خطوط نور في الهوا وإحساس بالعمق.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مصدر من ورا · دخان بيوضّح الشعاع</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد ليلي في شارع، غابة، أو أي مكان عايزينه يبان أكبر وأغرب.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">رعب</span><span class="chip">ليلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>volumetric light beams cutting through heavy fog, god rays, atmospheric haze, backlit silhouette, moody night exterior</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>fog drifts slowly through the beams, light shafts opening and closing as the haze moves</code>
+      </div>
+    </article>
+    <article class="card" data-tags="خارجي بورتريه">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="8" y="30" width="26" height="104" rx="13" fill="#4ade80" opacity=".10"/><circle cx="14" cy="44" r="4.2" fill="#86efac" opacity=".45"/><circle cx="22" cy="57" r="4.2" fill="#86efac" opacity=".45"/><circle cx="30" cy="70" r="4.2" fill="#86efac" opacity=".45"/><circle cx="14" cy="83" r="4.2" fill="#86efac" opacity=".45"/><circle cx="22" cy="96" r="4.2" fill="#86efac" opacity=".45"/><circle cx="30" cy="109" r="4.2" fill="#86efac" opacity=".45"/><circle cx="14" cy="122" r="4.2" fill="#86efac" opacity=".45"/><polygon points="72.1,47.0 163.0,69.5 137.0,114.5" fill="#e9ffc9" opacity=".13"/><circle cx="72.1" cy="47.0" r="18.0" fill="#e9ffc9" opacity=".10"/><circle cx="72.1" cy="47.0" r="7.5" fill="#e9ffc9" opacity=".95"/><circle cx="72.1" cy="47.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٣</span>
+        <div class="card__t">
+          <h2>Leaves</h2>
+          <p class="ar">ضوء بين الورق</p>
+        </div>
+      </div>
+      <p class="desc">شمس مفلترة من ورق الشجر: بقع نور و ظل عضوي على الوش والحيطة.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> شمس من فوق-شمال · ورق بيعمل بقع</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد نهار في جنينة، أو بورتريه طبيعي عايز شكل حي مش مصنوع.</p>
+      <div class="chips"><span class="chip">خارجي</span><span class="chip">بورتريه</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>dappled sunlight filtered through leaves, organic shadow pattern on skin and wall, warm green bounce light, natural outdoor portrait</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>leaves sway in the breeze, dappled light patterns dancing across the face and wall</code>
+      </div>
+    </article>
+    <article class="card" data-tags="رعب دراما">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="198.8,22.4 171.3,106.9 128.7,77.1" fill="#4ade80" opacity=".13"/><circle cx="198.8" cy="22.4" r="18.0" fill="#4ade80" opacity=".10"/><circle cx="198.8" cy="22.4" r="7.5" fill="#4ade80" opacity=".95"/><circle cx="198.8" cy="22.4" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٤</span>
+        <div class="card__t">
+          <h2>Green</h2>
+          <p class="ar">إضاءة خضراء</p>
+        </div>
+      </div>
+      <p class="desc">مصدر واحد بفلتر أخضر: إحساس مرض أو تكنولوجيا أو مكان مش طبيعي.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> مصدر أخضر من فوق-يمين · خلفية سودا</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد مستشفى مهجور، مختبر، أو توتر نفسي.</p>
+      <div class="chips"><span class="chip">رعب</span><span class="chip">دراما</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>sickly green light from a single source above, gelled green 5500K, unease, dark background, clinical horror</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the green light buzzes and flickers, shadows pulsing on the wall</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما مسرح">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><polygon points="150,20 118,92 182,92" fill="#fffbe8" opacity=".07"/><polygon points="111.4,46.0 169.9,75.3 130.1,108.7" fill="#fffbe8" opacity=".13"/><circle cx="111.4" cy="46.0" r="18.0" fill="#fffbe8" opacity=".10"/><circle cx="111.4" cy="46.0" r="7.5" fill="#fffbe8" opacity=".95"/><circle cx="111.4" cy="46.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٥</span>
+        <div class="card__t">
+          <h2>Spotlight</h2>
+          <p class="ar">سبوت لايت</p>
+        </div>
+      </div>
+      <p class="desc">دايرة نور حادة على الموضوع وخارجها ظلام: تركيز كامل على حاجة واحدة.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> سبوت من فوق-شمال · دايرة نور على الموضوع</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد مسرح، عرض، أو لحظة كشف حاجة واحدة مهمة.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">مسرح</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>hard theatrical spotlight pool on the subject, black surroundings, dust visible in the beam, stage performance, deep shadows</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>the spotlight tightens around the subject as dust swirls in the beam</code>
+      </div>
+    </article>
+    <article class="card" data-tags="دراما ليلي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="120" y="20" width="60" height="10" rx="5" fill="#ef4444" opacity=".35"/><rect x="150" y="20" width="30" height="10" rx="5" fill="#3b82f6" opacity=".45"/><polygon points="66.3,77.2 154.5,66.4 145.5,117.6" fill="#ef4444" opacity=".13"/><circle cx="66.3" cy="77.2" r="18.0" fill="#ef4444" opacity=".10"/><circle cx="66.3" cy="77.2" r="7.5" fill="#ef4444" opacity=".95"/><circle cx="66.3" cy="77.2" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><polygon points="233.7,77.2 154.5,117.6 145.5,66.4" fill="#3b82f6" opacity=".13"/><circle cx="233.7" cy="77.2" r="18.0" fill="#3b82f6" opacity=".10"/><circle cx="233.7" cy="77.2" r="7.5" fill="#3b82f6" opacity=".95"/><circle cx="233.7" cy="77.2" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٦</span>
+        <div class="card__t">
+          <h2>Siren</h2>
+          <p class="ar">نور الإنذار</p>
+        </div>
+      </div>
+      <p class="desc">أحمر وأزرق بالتبادل، حركة وإيقاع، وبيستخدم للحظات التوتر في الشارع.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> أحمر وأزرق بالتبادل من الجنبين</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد شرطة أو إسعاف، أو لحظة ذعر في نص الليل.</p>
+      <div class="chips"><span class="chip">دراما</span><span class="chip">ليلي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>alternating red and blue police siren light washing the face, motion streaks, night street, tension, cinematic still</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>red and blue light sweep across the face in alternating pulses, reflections strobing on wet asphalt</code>
+      </div>
+    </article>
+    <article class="card" data-tags="ليلي خارجي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><rect x="258" y="40" width="4" height="120" fill="#3a4b5f"/><circle cx="260" cy="38" r="7" fill="#ffb066" opacity=".95"/><circle cx="260" cy="38" r="16" fill="#ffb066" opacity=".14"/><polygon points="236.6,42.0 163.0,114.5 137.0,69.5" fill="#ffb066" opacity=".13"/><circle cx="236.6" cy="42.0" r="18.0" fill="#ffb066" opacity=".10"/><circle cx="236.6" cy="42.0" r="7.5" fill="#ffb066" opacity=".95"/><circle cx="236.6" cy="42.0" r="7.5" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٧</span>
+        <div class="card__t">
+          <h2>Street</h2>
+          <p class="ar">نور الشارع</p>
+        </div>
+      </div>
+      <p class="desc">لمبة صوديوم برتقالية من فوق، مع ألوان لافتات مختلطة في الخلفية.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> لمبة شارع من فوق-يمين · ألوان لافتات ورا</p>
+      <p class="when"><b>امتى تستخدمها:</b> مشهد ليلي في المدينة، أو بورتريه واقعي في شارع.</p>
+      <div class="chips"><span class="chip">ليلي</span><span class="chip">خارجي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>sodium street lamp from above-right at 2200K, wet asphalt, mixed shop sign colors in the background, night urban portrait</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>street lamp hums and flickers, background signs cycling through colors</code>
+      </div>
+    </article>
+    <article class="card" data-tags="خارجي وثائقي">
+      <div class="diagram"><svg viewBox="0 0 300 190" role="img" aria-label="رسم من فوق يوضح مكان النور والكاميرا"><rect width="300" height="190" rx="12" fill="#0c1219"/><g opacity=".35" stroke="#1c2733" stroke-width="1"><line x1="0" y1="150" x2="300" y2="150"/></g><circle cx="60" cy="34" r="22" fill="#dfe7f1" opacity=".10"/><circle cx="96" cy="28" r="17" fill="#dfe7f1" opacity=".10"/><circle cx="200" cy="30" r="20" fill="#dfe7f1" opacity=".10"/><circle cx="240" cy="38" r="16" fill="#dfe7f1" opacity=".10"/><polygon points="150.0,32.0 176.0,92.0 124.0,92.0" fill="#dfe7f1" opacity=".13"/><circle cx="150.0" cy="32.0" r="21.599999999999998" fill="#dfe7f1" opacity=".10"/><circle cx="150.0" cy="32.0" r="9" fill="#dfe7f1" opacity=".95"/><circle cx="150.0" cy="32.0" r="9" fill="none" stroke="#0b0f14" stroke-width="1.4" opacity=".55"/><circle cx="150.0" cy="92.0" r="24" fill="#2dd4bf" opacity=".08"/><circle cx="150.0" cy="92.0" r="15" fill="#16202c" stroke="#2dd4bf" stroke-width="2"/><circle cx="150.0" cy="88.0" r="4.5" fill="#2dd4bf" opacity=".8"/><rect x="136" y="160" width="28" height="14" rx="3" fill="#22303f" stroke="#3f566e" stroke-width="1"/><polygon points="141,160 159,160 150,150" fill="#2b3d4f"/><circle cx="150" cy="167" r="3.2" fill="#7f9cbb"/></svg></div>
+      <div class="card__head">
+        <span class="num">٢٨</span>
+        <div class="card__t">
+          <h2>Overcast</h2>
+          <p class="ar">جو غائم</p>
+        </div>
+      </div>
+      <p class="desc">سما مليانة سحاب = مصدر عملاق ناعم: مفيش ظلال تقريبًا وألوان هادية.</p>
+      <p class="cap"><span class="cap__k">الرسم</span> نور متساوي من فوق · مفيش ظلال</p>
+      <p class="when"><b>امتى تستخدمها:</b> تصوير وثائقي، مشهد واقعي، أو لما محتاج نور متساوي على أكتر من شخص.</p>
+      <div class="chips"><span class="chip">خارجي</span><span class="chip">وثائقي</span></div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت صورة</span><button class="copy" type="button">نسخ</button></div>
+        <code>flat overcast daylight, soft shadowless illumination, muted colors, documentary look, even light on the face, grey sky</code>
+      </div>
+      <div class="prompt">
+        <div class="prompt__h"><span>برومبت فيديو</span><button class="copy" type="button">نسخ</button></div>
+        <code>clouds drift overhead, the flat light shifting almost imperceptibly, no hard shadows</code>
+      </div>
+    </article>
+  </div>
+</main>
+<footer class="foot wrap">
+  <p><b>مكتبة الإضاءة العربية</b> · ٢٨ إضاءة · صفحة واحدة بدون مكتبات · البرومبتات إنجليزية عشان تتحط في أي أداة AI</p>
+  <p>الرسم توضيحي من فوق: الدايرة اللي في النص هي الموضوع، والمستطيل اللي تحت هو الكاميرا، والدواير الملوّنة هي مصادر النور.</p>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var grid=document.getElementById("grid");
+  var cards=[].slice.call(grid.querySelectorAll(".card"));
+  // reveal
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("is-in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -5% 0px",threshold:.05});
+    cards.forEach(function(c){io.observe(c);});
+  }
+  // copy
+  [].forEach.call(document.querySelectorAll(".copy"),function(b){
+    b.addEventListener("click",function(){
+      var code=b.closest(".prompt").querySelector("code").textContent.trim();
+      var done=function(){b.textContent="اتنسخ ✓";b.classList.add("is-done");setTimeout(function(){b.textContent="نسخ";b.classList.remove("is-done");},1600);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,function(){fallback(code,done);});}else{fallback(code,done);}
+    });
+  });
+  function fallback(text,cb){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}document.body.removeChild(ta);cb();}
+  // filters
+  var fbtns=[].slice.call(document.querySelectorAll(".fbtn"));
+  fbtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      fbtns.forEach(function(x){x.classList.remove("is-on");});btn.classList.add("is-on");
+      var f=btn.getAttribute("data-f");
+      cards.forEach(function(c){
+        var ok=(f==="الكل")||(c.getAttribute("data-tags")||"").indexOf(f)>-1;
+        c.classList.toggle("is-hidden",!ok);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
